@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.4](https://github.com/vergissberlin/railwayapp-influxdb/compare/v0.2.3...v0.2.4) (2026-11-30)
+
+
+### Bug Fixes
+
+* pin docker-compose InfluxDB image to 2.10.1 ([bb1621f](https://github.com/vergissberlin/railwayapp-influxdb/commit/bb1621f9d9083cf0faddfc89c84e8eb6c02d8376))
+
 ## [0.2.3](https://github.com/vergissberlin/railwayapp-influxdb/compare/v0.2.2...v0.2.3) (2026-11-30)
 
 
