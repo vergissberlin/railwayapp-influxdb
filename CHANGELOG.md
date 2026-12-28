@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.5](https://github.com/vergissberlin/railwayapp-influxdb/compare/v0.2.4...v0.2.5) (2026-12-28)
+
+
+### Chores
+
+* **deps:** update influxdb docker tag to v2.10.3 ([#22](https://github.com/vergissberlin/railwayapp-influxdb/issues/22)) ([e8c0bf5](https://github.com/vergissberlin/railwayapp-influxdb/commit/e8c0bf5acb33debea52af3080207b4a068f644f6))
+
 ## [0.2.4](https://github.com/vergissberlin/railwayapp-influxdb/compare/v0.2.3...v0.2.4) (2026-11-30)
 
 
